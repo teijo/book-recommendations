@@ -1,5 +1,16 @@
 # Engineering Team Reading List
 
+- [Personal Effectiveness & Psychology](#personal-effectiveness--psychology)
+- [Communication & Collaboration](#communication--collaboration)
+- [Engineering Leadership & Career Growth](#engineering-leadership--career-growth)
+- [Organizational Design & Culture](#organizational-design--culture)
+- [Product & Business Strategy](#product--business-strategy)
+- [Operations, DevOps & Platform Engineering](#operations-devops--platform-engineering)
+- [Technical: Software & Architecture](#technical-software--architecture)
+- [Industry History & Foundational Stories](#industry-history--foundational-stories)
+- [AI & Emerging Technology](#ai--emerging-technology)
+- [Business Fiction](#business-fiction)
+
 ## Personal Effectiveness & Psychology
 
 - **Flow: The Psychology of Optimal Experience** — Csíkszentmihályi: [Goodreads](https://www.goodreads.com/search?q=Flow+The+Psychology+of+Optimal+Experience+Csikszentmihalyi), [Amazon](https://www.amazon.com/s?k=Flow+The+Psychology+of+Optimal+Experience+Csikszentmihalyi), [Audible](https://www.audible.com/search?keywords=Flow+The+Psychology+of+Optimal+Experience+Csikszentmihalyi)
