@@ -1,4 +1,4 @@
-# Engineering Team Reading List
+# Software Engineering Team Reading List
 
 - [Personal Effectiveness & Psychology](#personal-effectiveness--psychology)
 - [Communication & Collaboration](#communication--collaboration)
